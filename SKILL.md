@@ -1,6 +1,6 @@
 ---
 name: instagram-metrics-tikhub
-description: Fetch and report Instagram influencer metrics with TikHub. Use when the user asks to collect Instagram profile/reel data, follower counts in K units, average Reel plays/views, "均播", "粉丝量k", "前十条除置顶", creator shortlists, or campaign outreach sheets from Instagram URLs or usernames, especially when TikHub should be used and the output should be CSV/XLSX.
+description: Fetch and report Instagram influencer metrics with TikHub. Use when the user asks to collect Instagram profile/reel data, follower counts in K units, average Reel plays/views, average views, creator shortlists, or campaign outreach sheets from Instagram URLs or usernames, especially when TikHub should be used and the output should be CSV/XLSX. Also use for Chinese outreach requests asking for "junbo", follower K, or latest 10 items excluding pinned posts.
 ---
 
 # Instagram Metrics TikHub
@@ -21,7 +21,7 @@ Use this skill to turn Instagram URLs or usernames into a metrics table for infl
 2. If XLSX output is needed, call `load_workspace_dependencies` and pass the returned Node.js packages path as `--node-modules`.
 3. Run `scripts/fetch_instagram_metrics.mjs` with `TIKHUB_TOKEN` set for the process.
 4. Verify the generated files exist and inspect the Summary sheet or CSV before answering.
-5. Report the output file link and the calculation口径 briefly.
+5. Report the output file link and the calculation method briefly.
 
 ## Command
 
