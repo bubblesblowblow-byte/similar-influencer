@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Metrics TikHub"
+  short_description: "Fetch Instagram follower and Reel play metrics with TikHub."
+  default_prompt: "Use $instagram-metrics-tikhub to fetch Instagram follower counts and last-10 non-pinned Reel average plays from TikHub."
